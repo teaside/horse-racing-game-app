@@ -1,0 +1,81 @@
+:root {
+  /* Colors */
+  --color-primary: #007bff;
+  --color-primary-hover: #0056b3;
+  --color-success: #32cd32;
+  --color-warning: #ffd700;
+  --color-danger: #ff4d4d;
+  --color-info: #4169e1;
+  --color-white: #ffffff;
+  --color-lightcoral: #f08080;
+  --gradient-horse-1: linear-gradient(135deg, #ff6b6b, #ee5a24);
+  --gradient-horse-2: linear-gradient(135deg, #e74c3c, #c0392b);
+
+  /* Backgrounds */
+  --bg-primary: #fff;
+  --bg-secondary: #fafafa;
+  --bg-tertiary: #f5f5f5;
+  --bg-light: #f0f0f0;
+
+  /* Text */
+  --text-primary: #000;
+  --text-secondary: #666;
+  --text-muted: #999;
+
+  /* Borders */
+  --border-color: #ccc;
+  --border-radius: 6px;
+  --border-radius-sm: 3px;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Typography */
+  --font-size-xs: 10px;
+  --font-size-sm: 11px;
+  --font-size-base: 12px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+
+  /* Layout */
+  --header-height: 60px;
+  --track-height: 45px;
+  --track-height-mobile: 40px;
+
+  /* Breakpoints */
+  --mobile-breakpoint: 768px;
+
+  /* Z-index */
+  --z-header: 10;
+  --z-sticky: 9;
+  --z-modal: 1000;
+}
+
+/* Dark theme */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-primary: #1e1e1e;
+    --bg-secondary: #2a2a2a;
+    --bg-tertiary: #3a3a3a;
+    --bg-light: #2a2a2a;
+
+    --text-primary: #f0f0f0;
+    --text-secondary: #ccc;
+    --text-muted: #999;
+
+    --border-color: #555;
+
+    --color-primary: #0d6efd;
+    --color-primary-hover: #0b5ed7;
+    --color-success: #228b22;
+    --color-danger: #ff4d4d;
+    --color-white: #ffffff;
+    --color-lightcoral: #f08080;
+    --gradient-horse-1: linear-gradient(135deg, #ff6b6b, #ee5a24);
+    --gradient-horse-2: linear-gradient(135deg, #e74c3c, #c0392b);
+  }
+}
